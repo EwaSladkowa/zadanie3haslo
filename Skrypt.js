@@ -1,25 +1,29 @@
 button = document.getElementById("sprawdz");
-button.addEventListener("click", sprawdz());
-function sprawdz() {
-  password = document.getElementById("password");
-  let abc = /[a-z]/.test(password);
-  let ABC = /[A-Z]/.test(password);
-  let cyfry = /[\d]/.test(password);
-  let special = /[^A-Za-z0-9]/.test(password);
-  p = document.getElementById("p");
+button.addEventListener("click", () => {
+    var password = document.getElementById("password").value;
+    let abc = /[a-z]/.test(password);
+    let ABC = /[A-Z]/.test(password);
+    let cyfry = /\d/.test(password);
+    let special = /[^A-Za-z0-9]/.test(password);
+    let len = password.length;
+    p = document.getElementById("h");
 
-  if (!password) {
-    innerHTML = "WPISZ HASŁO!";
-    return;
-  }
+    if (!password) {
+      if (p) p.innerHTML = "WPISZ HASŁO!";
+      return;
+    }
 
-  if (special && cyfry && ABC && abc && password.length >= 18) {
-    p.innerHTML = "BARDZO DOBRE";
-  } else if ((cyfry && abc && password.length >= 10) || password.length <= 17) {
-    p.innerHTML = "DOBRE";
-  } else if ((abc && password.length >= 5) || password.length <= 9) {
-    p.innerHTML = "ŚREDNIE";
-  } else {
-    p.innerHTML = "SŁABE";
-  }
-}
+    if (len >= 18 && special && cyfry && ABC && abc) {
+      p.innerHTML = "BARDZO DOBRE";
+      p.style.color = "green";
+    } else if (len >= 10 || len <= 17 && cyfry && abc) {
+      p.innerHTML = "DOBRE";
+      p.style.color = "yellowgreen";
+    } else if (len >= 5 || len <= 9 && abc) {
+      p.innerHTML = "ŚREDNIE";
+      p.style.color = "blue";
+    } else {
+      p.innerHTML = "SŁABE";
+      p.style.color = "orange";
+    }
+});

@@ -1,38 +1,41 @@
 <!DOCTYPE html>
 <html lang="pl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="styl.css" />
-    <title>Miernik jakości hasła</title>
-  </head>
-  <body>
-    <div class="baner">
-      <h1><a href="index.html">Sprawdź swoje hasło</a></h1>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styl.css" />
+  <title>Miernik jakości hasła</title>
+</head>
+
+<body>
+  <div class="baner">
+    <h1><a href="index.html">Sprawdź swoje hasło</a></h1>
+  </div>
+  <div class="div">
+    <div class="panel-lewy">
+      <h2>wybierz</h2>
+      <ol>
+        <li><a href="haslo.html">Sprawdź swoje hasło</a></li>
+        <li><a href="zasady.html">Zasady tworzenia hasła</a></li>
+      </ol>
     </div>
-    <div class="div">
-      <div class="panel-lewy">
-        <h2>wybierz</h2>
-        <ol>
-          <li><a href="haslo.html">Sprawdź swoje hasło</a></li>
-          <li><a href="zasady.html">Zasady tworzenia hasła</a></li>
-        </ol>
-      </div>
-      <div class="panel-prawy">
-          <p>Twoje hasło:</p>
-          <input type="password" id="password" />
-          <label for="password"></label>
-          <button id="sprawdz">Sprawdź</button>
-        <p id="p"></p>
-      </div>
+    <div class="panel-prawy">
+      <p>Twoje hasło:</p>
+      <input type="password" id="password" />
+      <label for="password"></label>
+      <button id="sprawdz">Sprawdź</button>
+      <h5 id="h"></h5>
     </div>
-    <div class="stopka">
-      <h3>Miernik jakości hasła</h3>
-      <p>
-        Stopkę opracował: Dokładnie przeczytałem wszystkie instrukcje i
-        wykonałem zadanie bez AI
-      </p>
-    </div>
-    <script src="Skrypt.js"></script>
-  </body>
+  </div>
+  <div class="stopka">
+    <h3>Miernik jakości hasła</h3>
+    <p>
+      Stopkę opracował: Dokładnie przeczytałem wszystkie instrukcje i
+      wykonałem zadanie bez AI
+    </p>
+  </div>
+  <script src="Skrypt.js"></script>
+</body>
+
 </html>

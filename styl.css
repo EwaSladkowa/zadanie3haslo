@@ -30,6 +30,11 @@
   text-align: center;
 }
 
+.panel-prawy p{
+  display: inline-flex;
+  margin: 5px;
+}
+
 .stopka {
   text-align: right;
   background-color: var(--stopka);
@@ -63,3 +68,4 @@ p {
 .div {
   display: flex;
 }
+
